@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card duel against the Cinder Warden</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <!-- Opponent bar -->
+  <header id="warden-bar" class="fighter-bar"></header>
+  <!-- Opponent hand, face-up and readable -->
+  <section id="warden-hand" class="hand hand-warden" aria-label="Warden hand"></section>
+  <!-- Middle of the table -->
+  <section id="table-middle">
+    <div id="resonance-panel"></div>
+    <div id="center-card"></div>
+    <div id="log-panel"></div>
+  </section>
+  <!-- Player bar + controls -->
+  <section id="player-bar" class="fighter-bar"></section>
+  <!-- Player hand -->
+  <section id="player-hand" class="hand hand-player" aria-label="Your hand"></section>
+  <!-- Overlays -->
+  <div id="title-screen" class="overlay"></div>
+  <div id="end-screen" class="overlay hidden"></div>
+  <div id="confetti-layer"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
